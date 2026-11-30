@@ -1,0 +1,9 @@
+<input type="file" id="f">
+<script>
+f.onchange = e => {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(e.target.files[0].slice(0, 10000));
+  a.download = 'sample.txt';
+  a.click();
+};
+</script>
